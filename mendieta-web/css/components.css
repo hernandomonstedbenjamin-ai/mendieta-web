@@ -1,0 +1,205 @@
+/* =========================================================
+ABOUT
+========================================================= */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.section-mini{
+    display:inline-block;
+    color:var(--accent);
+    font-weight:700;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+.about-grid h2{
+    font-family:"Cinzel",serif;
+    font-size:3rem;
+    margin-bottom:25px;
+}
+
+.about-grid p{
+    margin-bottom:18px;
+}
+
+/* =========================================================
+SERVICES
+========================================================= */
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.service{
+    background:white;
+    border-radius:var(--radius);
+    padding:40px;
+    text-align:center;
+    transition:var(--transition);
+    box-shadow:var(--shadow-sm);
+}
+
+.service:hover{
+    transform:translateY(-10px);
+    box-shadow:var(--shadow-lg);
+}
+
+.service i{
+    font-size:2.6rem;
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.service h3{
+    font-size:1.2rem;
+}
+
+/* =========================================================
+CONTACT
+========================================================= */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.contact-grid h2{
+    font-family:"Cinzel",serif;
+    font-size:3rem;
+    margin:20px 0;
+}
+
+.contact-grid p{
+    margin-bottom:18px;
+}
+
+/* =========================================================
+FOOTER
+========================================================= */
+
+.footer{
+    background:#111;
+    color:white;
+    padding:80px 0 50px;
+    text-align:center;
+}
+
+.footer h2{
+    font-family:"Cinzel",serif;
+    font-size:2.4rem;
+    margin-bottom:10px;
+    color:var(--accent);
+}
+
+.footer p{
+    color:#bdbdbd;
+}
+
+.footer-social{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    margin:35px 0;
+}
+
+.footer-social a{
+    width:52px;
+    height:52px;
+    border-radius:50%;
+    background:#222;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s;
+}
+
+.footer-social a:hover{
+    background:var(--primary);
+    transform:translateY(-5px);
+}
+
+.footer-social i{
+    font-size:1.3rem;
+}
+
+.copyright{
+    margin-top:30px;
+    font-size:.9rem;
+}
+
+/* =========================================================
+WHATSAPP
+========================================================= */
+
+.whatsapp-button{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    background:#25D366;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:2rem;
+
+    z-index:999;
+
+    box-shadow:var(--shadow-lg);
+
+    transition:.3s;
+
+}
+
+.whatsapp-button:hover{
+
+    transform:scale(1.12);
+
+}
+
+/* =========================================================
+SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ddd;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
